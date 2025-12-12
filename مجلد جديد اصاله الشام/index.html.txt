@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مطعم أصالة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- العنوان الرئيسي -->
+    <header>
+        <h1>مطعم أصالة</h1>
+        <nav>
+            <a href="#menu">المنيو</a>
+            <a href="#gallery">صور المطعم</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+سس
+    <!-- فقرة ترحيبية -->
+    <section id="welcome">
+        <p>مرحباً بك في مطعم أصالة ، نقدم أشهى الأكلات الشرقية والمشويات على أصولها.</p>
+    </section>
+
+    <!-- قسم المنيو -->
+    <section id="menu">
+        <h2>المنيو</h2>
+        <div class="menu-items">
+            <div class="item">
+                <h3>مشويات أصالة </h3>
+                <p>تتبيلة خاصة على الفحم</p>
+                <span class="price">180 جنيه</span>
+            </div>
+            <div class="item">
+                <h3>حمام محشي</h3>
+                <p>أرز شرقي ومكسرات</p>
+                <span class="price">150 جنيه</span>
+            </div>
+            <div class="item">
+                <h3>محشي مشكل</h3>
+                <p>طعم بيتي أصيل</p>
+                <span class="price">90 جنيه</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الصور -->
+    <section id="gallery">
+        <h2>صور المطعم والأطباق</h2>
+        <div class="gallery-items">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="طبق مشويات">
+            </div>
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb30" alt="محشي">
+            </div>
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1600891963983-11ed2b2e820f" alt="مشروب شامي">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل والحجز -->
+    <section id="contact">
+        <h2>تواصل معنا</h2>
+        <form class="contact-form">
+            <input typ e="text" placeholder="الاسم" required>
+            <input type="tel" placeholder="رقم الهاتف" required>
+            <textarea placeholder="رسالتك أو الحجز" required></textarea>
+            <button type="submit">إرسال</button>
+        </form>
+        <p>الهاتف: <01189705499/p>
+        <p>العنوان: القاهرة – مصر</p>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>© 2025 مطعم أصالة الشام     — جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
